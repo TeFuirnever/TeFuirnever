@@ -1,8 +1,75 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="580" viewBox="0 0 1280 580" role="img" aria-labelledby="title desc">
-  <title id="title">Azhou neofetch system snapshot</title>
+  <title id="title">Azhou neofetch system snapshot (light)</title>
   <desc id="desc">Neofetch-style terminal card: the avatar as coloured ASCII art beside live GitHub stats, regenerated daily by GitHub Actions.</desc>
+  <style>
+    :root {
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --ease-breath: cubic-bezier(0.45, 0, 0.55, 1);
+    }
+    @keyframes soft-in {
+      0% { opacity: 0; transform: translateY(4px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes rise-in {
+      0% { opacity: 0; transform: translateY(8px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes slide-in {
+      0% { opacity: 0; transform: translateX(-6px); }
+      100% { opacity: 1; transform: translateX(0); }
+    }
+    @keyframes pop-in {
+      0% { opacity: 0; transform: scale(0.86); }
+      100% { opacity: 1; transform: scale(1); }
+    }
+    @keyframes swatch-in {
+      0% { opacity: 0; transform: translateY(4px) scaleX(0.88); }
+      100% { opacity: 1; transform: translateY(0) scaleX(1); }
+    }
+    @keyframes cursor-blink {
+      0%, 42% { opacity: 0.92; }
+      56%, 90% { opacity: 0.12; }
+      100% { opacity: 0.92; }
+    }
+    @keyframes live-pulse {
+      0%, 100% { opacity: 0.95; transform: scale(1); }
+      50% { opacity: 0.38; transform: scale(0.84); }
+    }
+    .m-pill { animation: soft-in 420ms var(--ease-out) 0ms both; }
+    .m-panel { animation: rise-in 480ms var(--ease-out) 40ms both; }
+    .m-head { animation: rise-in 460ms var(--ease-out) 80ms both; }
+    .m-meta { animation: soft-in 420ms var(--ease-out) 130ms both; }
+    .m-wk { animation: soft-in 360ms var(--ease-out) both; }
+    .m-chip { animation: rise-in 440ms var(--ease-out) both; }
+    .m-dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: pop-in 320ms var(--ease-out) both;
+    }
+    .m-band { animation: soft-in 460ms var(--ease-out) both; }
+    .m-row { animation: slide-in 380ms var(--ease-out) both; }
+    .m-swatch {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: swatch-in 360ms var(--ease-out) both;
+    }
+    .m-cursor { animation: cursor-blink 1.25s var(--ease-breath) 900ms infinite; }
+    .m-live {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: live-pulse 3.2s var(--ease-breath) 1050ms infinite;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
   <defs>
-    <linearGradient id="peach" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0" stop-color="#FFF0E6"/>
       <stop offset="1" stop-color="#FFD8C3"/>
     </linearGradient>
@@ -10,17 +77,23 @@
       <circle cx="2" cy="2" r="1.5" fill="#3F2414" opacity="0.08"/>
     </pattern>
   </defs>
-  <rect x="8" y="8" width="1264" height="564" rx="30" fill="url(#peach)" stroke="#E8C6B1" stroke-width="2"/>
+  <rect x="8" y="8" width="1264" height="564" rx="30" fill="url(#bg)" stroke="#E8C6B1" stroke-width="2"/>
   <rect x="8" y="8" width="1264" height="564" rx="30" fill="url(#dots)"/>
-  <rect x="54" y="42" width="346" height="34" rx="17" fill="#FA9439"/>
-  <text x="227" y="64" fill="#3F2414" font-family="Inter, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="900" letter-spacing="1.8" text-anchor="middle">SYSTEM SNAPSHOT · 系统快照</text>
-  <g transform="translate(54 96)">
-    <rect x="0" y="0" width="1172" height="452" rx="26" fill="#3F2414" stroke="#3F2414" stroke-width="3"/>
-    <circle cx="32" cy="30" r="6" fill="#FA9439"/>
-    <circle cx="52" cy="30" r="6" fill="#FAA67C"/>
-    <circle cx="72" cy="30" r="6" fill="#FEF9EB"/>
-    <text x="586" y="35" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="14" text-anchor="middle">azhou@github: neofetch</text>
+  <g class="m-pill">
+    <rect x="54" y="42" width="346" height="34" rx="17" fill="#FA9439"/>
+    <text x="227" y="64" fill="#3F2414" font-family="Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="900" letter-spacing="1.8" text-anchor="middle">SYSTEM SNAPSHOT · 系统快照</text>
   </g>
+  <g transform="translate(54 96)">
+    <g class="m-panel">
+      <rect x="0" y="0" width="1172" height="452" rx="26" fill="#3F2414" stroke="#3F2414" stroke-width="3"/>
+      <circle class="m-dot" style="animation-delay:110ms" cx="32" cy="30" r="6" fill="#FA9439"/>
+      <circle class="m-dot" style="animation-delay:155ms" cx="52" cy="30" r="6" fill="#FAA67C"/>
+      <circle class="m-dot" style="animation-delay:200ms" cx="72" cy="30" r="6" fill="#FEF9EB"/>
+      <text x="586" y="35" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="14" text-anchor="middle">azhou@github: neofetch</text>
+      <rect class="m-cursor" x="687.7" y="23" width="7" height="14" rx="1.5" fill="#FA9439"/>
+    </g>
+  </g>
+  <g class="m-band" style="animation-delay:120ms">
     <text x="147.8" y="156.0" fill="#CD6950" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">=</text>
     <text x="153.5" y="156.0" fill="#F16B55" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">+</text>
     <text x="159.2" y="156.0" fill="#FF6B59" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">+</text>
@@ -358,6 +431,8 @@
     <text x="393.0" y="236.4" fill="#D0312D" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">:</text>
     <text x="398.7" y="236.4" fill="#FF5A4D" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">+</text>
     <text x="404.4" y="236.4" fill="#F45F51" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">=</text>
+  </g>
+  <g class="m-band" style="animation-delay:175ms">
     <text x="90.8" y="249.8" fill="#CF302A" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">:</text>
     <text x="96.5" y="249.8" fill="#FF5345" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">=</text>
     <text x="102.2" y="249.8" fill="#FF5746" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">=</text>
@@ -746,6 +821,8 @@
     <text x="393.0" y="330.2" fill="#BF231C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">:</text>
     <text x="398.7" y="330.2" fill="#E4626C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">=</text>
     <text x="404.4" y="330.2" fill="#DD6876" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">=</text>
+  </g>
+  <g class="m-band" style="animation-delay:230ms">
     <text x="90.8" y="343.6" fill="#985D47" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">:</text>
     <text x="96.5" y="343.6" fill="#770F0D" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">.</text>
     <text x="102.2" y="343.6" fill="#52120A" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">.</text>
@@ -1133,6 +1210,8 @@
     <text x="370.2" y="424.0" fill="#FFF1C1" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">#</text>
     <text x="375.9" y="424.0" fill="#FFF0C2" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">#</text>
     <text x="404.4" y="424.0" fill="#DEA469" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">+</text>
+  </g>
+  <g class="m-band" style="animation-delay:285ms">
     <text x="102.2" y="437.4" fill="#BE9669" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">=</text>
     <text x="107.9" y="437.4" fill="#C09268" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">=</text>
     <text x="113.6" y="437.4" fill="#FFDEAB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">*</text>
@@ -1418,34 +1497,57 @@
     <text x="341.7" y="517.8" fill="#E78B43" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">+</text>
     <text x="347.4" y="517.8" fill="#F79443" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">+</text>
     <text x="353.1" y="517.8" fill="#DD9352" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle" xml:space="preserve">+</text>
+  </g>
+  <g class="m-row" style="animation-delay:160ms">
     <text x="480" y="180" fill="#FA9439" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="20" font-weight="700">azhou@github</text>
     <text x="480" y="204" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="17" xml:space="preserve">────────────────────────</text>
+  </g>
+  <g class="m-row" style="animation-delay:210ms">
     <text x="480" y="238" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">os</text>
     <text x="628" y="238" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: GitHub Actions · ubuntu-latest</text>
+  </g>
+  <g class="m-row" style="animation-delay:242ms">
     <text x="480" y="264" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">host</text>
     <text x="628" y="264" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: TeFuirnever/TeFuirnever</text>
+  </g>
+  <g class="m-row" style="animation-delay:274ms">
     <text x="480" y="290" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">uptime</text>
     <text x="628" y="290" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 8 years · since 2018-09</text>
+  </g>
+  <g class="m-row" style="animation-delay:306ms">
     <text x="480" y="316" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">packages</text>
     <text x="628" y="316" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 17 original public repos</text>
+  </g>
+  <g class="m-row" style="animation-delay:338ms">
     <text x="480" y="342" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">shell</text>
     <text x="628" y="342" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: agent-skills × human judgment</text>
+  </g>
+  <g class="m-row" style="animation-delay:370ms">
     <text x="480" y="368" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">motto</text>
     <text x="628" y="368" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: proof over promises</text>
+  </g>
+  <g class="m-row" style="animation-delay:402ms">
     <text x="480" y="394" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">stars</text>
     <text x="628" y="394" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 1,088</text>
+  </g>
+  <g class="m-row" style="animation-delay:434ms">
     <text x="480" y="420" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">followers</text>
     <text x="628" y="420" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 83</text>
+  </g>
+  <g class="m-row" style="animation-delay:466ms">
     <text x="480" y="446" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">commits</text>
     <text x="628" y="446" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 976 total · 942 (12mo)</text>
+  </g>
+  <g class="m-row" style="animation-delay:498ms">
     <text x="480" y="472" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">loc</text>
     <text x="628" y="472" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 565,204 lines of code</text>
-  <rect x="480" y="496" width="48" height="18" rx="5" fill="#FA9439"/>
-  <rect x="538" y="496" width="48" height="18" rx="5" fill="#FAA67C"/>
-  <rect x="596" y="496" width="48" height="18" rx="5" fill="#9C4D22"/>
-  <rect x="654" y="496" width="48" height="18" rx="5" fill="#FEF9EB"/>
-  <rect x="712" y="496" width="48" height="18" rx="5" fill="#FFD8C3"/>
-  <rect x="770" y="496" width="48" height="18" rx="5" fill="#E0761B"/>
-  <rect x="828" y="496" width="48" height="18" rx="5" fill="#7A3B1D"/>
-  <rect x="886" y="496" width="48" height="18" rx="5" fill="#F4D9C8"/>
+  </g>
+  <rect class="m-swatch" style="animation-delay:520ms" x="480" y="496" width="48" height="18" rx="5" fill="#FA9439"/>
+  <rect class="m-swatch" style="animation-delay:544ms" x="538" y="496" width="48" height="18" rx="5" fill="#FAA67C"/>
+  <rect class="m-swatch" style="animation-delay:568ms" x="596" y="496" width="48" height="18" rx="5" fill="#9C4D22"/>
+  <rect class="m-swatch" style="animation-delay:592ms" x="654" y="496" width="48" height="18" rx="5" fill="#FEF9EB"/>
+  <rect class="m-swatch" style="animation-delay:616ms" x="712" y="496" width="48" height="18" rx="5" fill="#FFD8C3"/>
+  <rect class="m-swatch" style="animation-delay:640ms" x="770" y="496" width="48" height="18" rx="5" fill="#E0761B"/>
+  <rect class="m-swatch" style="animation-delay:664ms" x="828" y="496" width="48" height="18" rx="5" fill="#7A3B1D"/>
+  <rect class="m-swatch" style="animation-delay:688ms" x="886" y="496" width="48" height="18" rx="5" fill="#F4D9C8"/>
 </svg>

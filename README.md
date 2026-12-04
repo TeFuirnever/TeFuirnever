@@ -26,9 +26,19 @@
 
 [![Latest release](https://img.shields.io/github/v/release/TeFuirnever/azhou-ai-hub?style=flat&label=Release&color=FA9439)](https://github.com/TeFuirnever/azhou-ai-hub/releases/latest)
 
-[![Last year contribution heatmap](https://raw.githubusercontent.com/TeFuirnever/TeFuirnever/main/assets/profile/card-contributions.svg)](https://github.com/TeFuirnever)
+<a href="https://github.com/TeFuirnever">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-contributions-dark.svg" />
+    <img src="assets/profile/card-contributions.svg" alt="近一年公开贡献热力图与活跃统计" width="100%" />
+  </picture>
+</a>
 
-[![Neofetch-style system snapshot](https://raw.githubusercontent.com/TeFuirnever/TeFuirnever/main/assets/profile/card-neofetch.svg)](https://github.com/TeFuirnever)
+<a href="https://github.com/TeFuirnever">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/profile/card-neofetch-dark.svg" />
+    <img src="assets/profile/card-neofetch.svg" alt="Neofetch 风格系统快照" width="100%" />
+  </picture>
+</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TeFuirnever/TeFuirnever/output/snake-dark.svg" />

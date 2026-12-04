@@ -38,7 +38,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/profile/card-neofetch.svg assets/profile/card-contributions.svg
+          git add README.md assets/profile/card-neofetch.svg assets/profile/card-neofetch-dark.svg assets/profile/card-contributions.svg assets/profile/card-contributions-dark.svg
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
