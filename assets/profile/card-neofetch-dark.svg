@@ -1536,11 +1536,11 @@
   </g>
   <g class="m-row" style="animation-delay:466ms">
     <text x="480" y="446" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">commits</text>
-    <text x="628" y="446" fill="#FBF5EA" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 986 total · 952 (12mo)</text>
+    <text x="628" y="446" fill="#FBF5EA" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 993 total · 959 (12mo)</text>
   </g>
   <g class="m-row" style="animation-delay:498ms">
     <text x="480" y="472" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">loc</text>
-    <text x="628" y="472" fill="#FBF5EA" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 566,327 lines of code</text>
+    <text x="628" y="472" fill="#FBF5EA" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 576,995 lines of code</text>
   </g>
   <rect class="m-swatch" style="animation-delay:520ms" x="480" y="496" width="48" height="18" rx="5" fill="#FA9439"/>
   <rect class="m-swatch" style="animation-delay:544ms" x="538" y="496" width="48" height="18" rx="5" fill="#FAA67C"/>
