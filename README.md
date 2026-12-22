@@ -12,7 +12,7 @@
 [![Followers](https://img.shields.io/badge/Followers-84-3F2414?style=flat&logo=github&logoColor=white)](https://github.com/TeFuirnever?tab=followers)
 [![Original Repos](https://img.shields.io/badge/Original%20Repos-18-FAA67C?style=flat&logo=github&logoColor=white)](https://github.com/TeFuirnever?tab=repositories)
 [![Commits](https://img.shields.io/badge/Commits-1.2k-FA9439?style=flat&logo=github&logoColor=white)](https://github.com/TeFuirnever?tab=overview)
-[![Lines of Code](https://img.shields.io/badge/Lines%20of%20Code-656.8k-3F2414?style=flat&logo=github&logoColor=white)](https://github.com/TeFuirnever?tab=repositories)
+[![Lines of Code](https://img.shields.io/badge/Lines%20of%20Code-635.7k-3F2414?style=flat&logo=github&logoColor=white)](https://github.com/TeFuirnever?tab=repositories)
 <!-- STATS-END -->
 
 <a href="https://github.com/TeFuirnever/azhou-ai-hub">
