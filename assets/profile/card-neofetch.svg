@@ -1532,7 +1532,7 @@
   </g>
   <g class="m-row" style="animation-delay:434ms">
     <text x="480" y="420" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">followers</text>
-    <text x="628" y="420" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 84</text>
+    <text x="628" y="420" fill="#FEF9EB" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15">: 82</text>
   </g>
   <g class="m-row" style="animation-delay:466ms">
     <text x="480" y="446" fill="#FAA67C" font-family="'SFMono-Regular', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="15" font-weight="700">commits</text>
